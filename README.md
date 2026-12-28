@@ -1,18 +1,13 @@
-# PlayGround
+# WordQuest Academy — The Exposition Isles
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+A playful, Roblox-inspired learning adventure for Grade 7 informational-text skills. Explore five floating islands, work through 20 evidence-based reading challenges, earn XP and gems, and unlock the Master Expositor badge.
 
-**Created using [OMGithub.com](https://go.ondev.store/).**
+## Play
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/jhanmattrodriguez-afk/PlayGround)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/jhanmattrodriguez-afk/PlayGround)
+```sh
+npm start
+```
 
-- 🎮 [Open the project](https://go.ondev.store/jhanmattrodriguez-afk/PlayGround).
-- ✨ [Remix this project](https://go.ondev.store/jhanmattrodriguez-afk/PlayGround?remix=1).
-- 💻 [Explore the source](https://github.com/jhanmattrodriguez-afk/PlayGround).
-- 🛠️ [Check build runs](https://github.com/jhanmattrodriguez-afk/PlayGround/actions).
-- 🐛 [Report an issue](https://github.com/jhanmattrodriguez-afk/PlayGround/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/jhanmattrodriguez-afk).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-<!-- omgithub:readme:end -->
+Open [http://localhost:3002](http://localhost:3002). Keyboard: **WASD / arrow keys** to move, **E** near an island to explore. You can also click an island marker or tap the map. Progress is saved locally in your browser.
+
+No build step or dependencies required. The illustrations are drawn directly on canvas; Google Fonts are an optional enhancement.
