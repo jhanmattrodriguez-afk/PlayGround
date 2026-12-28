@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <defs>
+    <style>
+      .skin{fill:#d99b72}.skin2{fill:#e9b18a}.hair{fill:#253247}.hairhi{fill:#34435b}.shirt{fill:#14b8c5}.shirtshade{fill:#0d94a6}.ink{fill:#24324a}.white{fill:#fff}.cheek{fill:#ef9188}.line{fill:none;stroke:#24324a;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.shine{fill:#fff;opacity:.72}
+    </style>
+    <g id="teacher">
+      <!-- shoulders and friendly teal shirt -->
+      <path class="shirt" d="M72 286 Q79 249 122 236 L162 224 L238 224 L278 236 Q321 249 328 286 L340 365 L60 365Z"/>
+      <path class="shirtshade" d="M162 224L190 256L218 224L210 365H170Z"/>
+      <path class="white" d="M163 224L190 255L177 273L150 235ZM218 224L190 255L204 273L230 235Z"/>
+      <path class="line" d="M190 258V351"/>
+      <circle cx="190" cy="285" r="3" fill="#d5faff"/><circle cx="190" cy="310" r="3" fill="#d5faff"/><circle cx="190" cy="335" r="3" fill="#d5faff"/>
+      <!-- neck and face -->
+      <path class="skin" d="M166 203H214V239Q190 260 166 239Z"/>
+      <ellipse class="skin2" cx="190" cy="153" rx="77" ry="91"/>
+      <ellipse class="skin" cx="112" cy="159" rx="12" ry="20"/><ellipse class="skin" cx="268" cy="159" rx="12" ry="20"/>
+      <!-- wavy hair -->
+      <path class="hair" d="M114 147Q99 101 124 72Q133 40 170 45Q200 26 224 45Q262 40 270 78Q287 104 267 147L251 119Q245 106 240 88Q224 106 205 92Q179 109 155 94Q148 121 130 134L126 158Z"/>
+      <path class="hairhi" d="M128 91Q132 59 160 60Q143 76 151 100Q133 113 128 133ZM177 50Q196 38 215 54Q197 51 187 68ZM226 57Q253 58 260 88Q246 75 235 80Z"/>
+      <!-- expressive eyes and brows -->
+      <path class="line" d="M143 142Q159 132 174 141M207 141Q224 132 239 142"/>
+      <ellipse class="white" cx="160" cy="158" rx="11" ry="13"/><ellipse class="white" cx="222" cy="158" rx="11" ry="13"/>
+      <ellipse class="ink" cx="163" cy="160" rx="5" ry="8"/><ellipse class="ink" cx="219" cy="160" rx="5" ry="8"/>
+      <path class="skin" d="M185 158Q177 181 188 182Q198 183 197 177"/>
+      <ellipse class="cheek" cx="137" cy="182" rx="12" ry="6" opacity=".55"/><ellipse class="cheek" cx="243" cy="182" rx="12" ry="6" opacity=".55"/>
+      <path class="line" d="M166 198Q190 217 214 197"/>
+    </g>
+    <g id="thumb">
+      <path class="skin2" d="M295 286Q309 278 314 258L321 226Q324 214 334 218Q342 221 337 242L349 213Q354 202 363 207Q371 211 364 231L377 211Q384 204 391 211Q397 218 388 235Q401 225 406 235Q410 243 399 255L381 285Q370 302 348 305L324 308Z"/>
+      <path class="line" d="M324 279L344 286M345 256L362 263M361 244L378 251"/>
+    </g>
+  </defs>
+  <!-- Six different reactions, each in its own 300x300 square -->
+  <g transform="translate(0 0)"><rect width="300" height="300" rx="32" fill="#e9f8ef"/><circle cx="250" cy="47" r="25" fill="#ffe58b"/><path d="M250 13v-10m0 88v-10m-44-34h-10m108 0h-10m-75-31-8-8m78 78-8-8m0-62 8-8m-78 78 8-8" stroke="#f2bd43" stroke-width="6" stroke-linecap="round"/><g transform="translate(-35 -35) scale(.96)"><use href="#teacher"/><use href="#thumb"/></g><path d="M40 251l8 13 14-3-7 12 7 12-14-3-8 12-2-14-14-5 13-6Z" fill="#ffd45c"/></g>
+  <g transform="translate(300 0)"><rect width="300" height="300" rx="32" fill="#eff0ff"/><path d="M252 36l7 16 17 2-13 11 4 17-15-9-15 9 4-17-13-11 17-2Z" fill="#ffce58"/><g transform="translate(-340 -35) rotate(-5 490 170) scale(.96)"><use href="#teacher"/></g><path d="M220 254Q245 225 249 192L252 139" fill="none" stroke="#14b8c5" stroke-width="24" stroke-linecap="round"/><path d="M247 143Q239 135 242 123L246 108Q248 99 255 103L260 116Q265 103 272 106Q279 109 273 122L280 113Q288 110 290 117Q292 123 283 136Q273 151 257 153Z" fill="#e9b18a" stroke="#24324a" stroke-width="5" stroke-linejoin="round"/><path d="M76 85l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2Z" fill="#ff9e7d"/><path d="M254 173l5 11 12 2-9 8 2 12-10-6-10 6 3-12-9-8 12-2Z" fill="#ffd45c"/><path d="M165 178Q190 201 215 178" fill="none" stroke="#24324a" stroke-width="6" stroke-linecap="round"/></g>
+  <g transform="translate(600 0)"><rect width="300" height="300" rx="32" fill="#fff5dd"/><path d="M245 28l9 20 22 2-17 14 5 21-19-11-19 11 5-21-17-14 22-2Z" fill="#ffc844"/><g transform="translate(-635 -35) scale(.96)"><use href="#teacher"/></g><path d="M56 228l7 15 17 2-13 11 4 17-15-9-15 9 3-17-13-11 17-2Z" fill="#ff9b72"/><path d="M168 178Q190 190 212 178" fill="none" stroke="#24324a" stroke-width="6" stroke-linecap="round"/><path d="M223 115q10-14 20 0q10-14 20 0q0 17-20 27q-20-10-20-27Z" fill="#f58e9b"/></g>
+  <g transform="translate(0 300)"><rect width="300" height="300" rx="32" fill="#eaf4ff"/><g transform="translate(-35 -35) scale(.96)"><use href="#teacher"/><path d="M278 248Q299 215 281 183L263 111" fill="none" stroke="#14b8c5" stroke-width="22" stroke-linecap="round"/><path d="M263 119Q252 114 253 104L255 89Q257 81 264 84L268 100L272 83Q275 76 282 81L282 99L288 86Q295 82 298 89L292 108Q289 121 277 129Z" fill="#e9b18a" stroke="#24324a" stroke-width="5" stroke-linejoin="round"/></g><path d="M237 39q19-25 37 0q0 23-19 35q-18-12-18-35Z" fill="#b9d8ff"/><text x="242" y="64" font-family="Arial,sans-serif" font-size="29" font-weight="bold" fill="#436bb3">?</text><path d="M164 178Q190 166 216 179" fill="none" stroke="#24324a" stroke-width="6" stroke-linecap="round"/><path d="M159 130l16 5m37-5-16 5" class="line"/></g>
+  <g transform="translate(300 300)"><rect width="300" height="300" rx="32" fill="#fff0ec"/><g transform="translate(-35 -35) scale(.96)"><use href="#teacher"/><path d="M278 248Q251 225 226 183L202 140" fill="none" stroke="#14b8c5" stroke-width="24" stroke-linecap="round"/><path d="M187 145Q178 136 178 121L176 99Q176 90 183 90Q190 90 191 105L192 83Q193 74 201 75Q208 76 205 92L210 80Q217 77 220 84L217 101Q225 91 231 97Q236 102 228 115L215 138Q205 151 187 145Z" fill="#e9b18a" stroke="#24324a" stroke-width="5" stroke-linejoin="round"/></g><path d="M228 108q12 18 2 32q-13-2-10-14q2-9 8-18Z" fill="#66cbe0"/><path d="M167 185Q190 174 213 185" fill="none" stroke="#24324a" stroke-width="6" stroke-linecap="round"/><path d="M157 135q11 6 22 1m33 0q11 5 22-1" class="line"/></g>
+  <g transform="translate(600 300)"><rect width="300" height="300" rx="32" fill="#f2edff"/><circle cx="250" cy="65" r="28" fill="#fff" stroke="#b6a2e8" stroke-width="5"/><path d="M251 84l12 29" stroke="#b0845e" stroke-width="7" stroke-linecap="round"/><circle cx="251" cy="65" r="15" fill="none" stroke="#526a9b" stroke-width="4"/><g transform="translate(-635 -35) scale(.96)"><use href="#teacher"/></g><path d="M164 178Q190 198 216 178" fill="none" stroke="#24324a" stroke-width="6" stroke-linecap="round"/><path d="M157 135q11 4 22-1m33-1q11 5 22 0" class="line"/></g>
+</svg>

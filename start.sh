@@ -29,6 +29,12 @@ if source.count(declaration) != 1 or source.count(invocation) != 2:
     raise SystemExit("Expected app entry points were not found exactly; refusing to build.")
 built = source.replace(declaration, "function renderTopbar(){", 1).replace(invocation, "${renderTopbar()}")
 Path(sys.argv[2]).write_text(built, encoding="utf-8")
+asset = Path(sys.argv[1]).parent / "assets" / "essay-quest-teacher-reactions.svg"
+if not asset.is_file():
+    raise SystemExit(f"Teacher reaction artwork is missing: {asset}")
+output_asset = Path(sys.argv[2]).parent / "assets" / asset.name
+output_asset.parent.mkdir(parents=True, exist_ok=True)
+output_asset.write_bytes(asset.read_bytes())
 PY
 
 run python3 - "$PROJECT_DIR" "$BUILD_DIR" "$WORKER_WEB_DIR/deployment-output.json" <<'PY'
