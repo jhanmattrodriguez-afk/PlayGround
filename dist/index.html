@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#111c38">
+  <title>WordQuest Academy — The Exposition Isles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900;1000&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="WordQuest Academy home"><span class="brand-mark">W<span>Q</span></span><span>WORDQUEST <i>ACADEMY</i></span></a>
+      <div class="world-label"><span class="live-dot"></span> THE EXPOSITION ISLES <span class="season">SEASON 01</span></div>
+      <div class="player-stats"><div class="stat-pill streak"><span>✦</span><b id="streak">0</b><small>STREAK</small></div><div class="stat-pill gems"><span>◆</span><b id="gems">0</b><small>GEMS</small></div><button class="sound-button" id="sound-toggle" aria-label="Toggle sound">♫</button><button class="avatar-chip" title="Your explorer profile">🧑🏽‍🚀</button></div>
+    </header>
+    <section class="game-layout">
+      <aside class="left-rail">
+        <div class="rail-heading"><span>YOUR JOURNEY</span><span class="rail-icon">✧</span></div>
+        <div class="level-card"><div class="level-top"><span class="level-icon">🧭</span><div><small>EXPLORER LEVEL</small><strong id="level-name">ROOKIE READER</strong></div><b id="level-num">01</b></div><div class="xp-track"><span id="xp-fill"></span></div><div class="xp-label"><span id="xp-text">0 / 300 XP</span><span>NEXT LEVEL</span></div></div>
+        <div class="map-title">ISLANDS <span>05</span></div>
+        <nav class="island-list" id="island-list" aria-label="Learning islands"></nav>
+        <div class="daily-card"><div class="daily-icon">⚡</div><div><strong>DAILY CHALLENGE</strong><p>Find the strongest evidence!</p><button id="daily-button">TAKE CHALLENGE <span>→</span></button></div></div>
+        <div class="rail-bottom"><span class="online-dot"></span> 1,284 explorers learning <span class="people">●●●</span></div>
+      </aside>
+      <section class="world-area" aria-label="Explore the learning islands">
+        <div class="world-toolbar"><div><span class="eyebrow">WELCOME BACK, EXPLORER</span><h1>Knowledge <em>island-hops.</em></h1><p>Explore the isles. Unlock the power of information.</p></div><button class="map-help" id="help-button">? <span>HOW TO PLAY</span></button></div>
+        <div class="world-window" id="world-window">
+          <canvas id="world-canvas" aria-label="A colorful floating island world with learning stations"></canvas>
+          <div class="world-label-chip"><span>✧</span> CLOUDSEA REGION <span class="coords">MAP 01 / 05</span></div>
+          <div class="world-controls"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span> <small>MOVE</small><span class="or">OR</span><span class="mouse-icon">⌖</span><small>TAP AN ISLAND</small></div>
+          <div class="world-toast" id="world-toast"></div>
+        </div>
+        <div class="quest-bar"><div class="quest-flag">✦</div><div class="quest-copy"><span>YOUR NEXT QUEST</span><strong id="next-quest">Visit the Structure Studio</strong></div><div class="quest-progress"><div class="quest-progress-track"><i id="quest-progress"></i></div><small id="quest-progress-label">0 OF 5 ISLANDS</small></div><button class="quest-go" id="quest-go">LET’S GO <span>→</span></button></div>
+      </section>
+      <aside class="right-rail">
+        <div class="right-top"><span>FIELD GUIDE</span><button id="guide-toggle" aria-label="Toggle field guide">↗</button></div>
+        <div class="guide-hero"><div class="guide-orbit">✧</div><span>YOUR LEARNING TOOLKIT</span><strong>Read like a<br>researcher.</strong><p>Every clue you uncover builds a sharper, more thoughtful reader.</p></div>
+        <div class="skills-title">SKILLS YOU’LL UNLOCK <span>✦</span></div>
+        <div class="skill-list" id="skill-list"></div>
+        <div class="badge-box"><div class="badge-art">🏆</div><div><span>FINAL REWARD</span><strong>THE MASTER<br>EXPOSITOR</strong><small>Complete all 5 islands</small></div><div class="badge-lock" id="badge-lock">🔒</div></div>
+        <div class="right-tip"><span>💡</span><p><b>Explorer tip</b><br>Good readers ask: <em>What’s the evidence?</em></p></div>
+      </aside>
+    </section>
+    <div class="mobile-nav"><span>🗺️<small>WORLD</small></span><span>📖<small>GUIDE</small></span><span>🏆<small>BADGES</small></span></div>
+  </main>
+  <div class="modal-backdrop" id="modal-backdrop" hidden><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"></section></div>
+  <div class="toast-pop" id="toast-pop" aria-live="polite"></div>
+  <script src="game.js"></script>
+</body>
+</html>

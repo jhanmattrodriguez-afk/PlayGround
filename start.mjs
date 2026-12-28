@@ -2,8 +2,8 @@ import { createReadStream, existsSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { extname, resolve, sep } from 'node:path';
 
-const root = process.cwd();
-const port = Number(process.env.PORT || 3002);
+const root = resolve(process.cwd(), 'dist');
+const port = Number(process.env.PORT || 3000);
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json' };
 
 createServer((request, response) => {
